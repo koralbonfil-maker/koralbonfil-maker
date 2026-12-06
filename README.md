@@ -12,14 +12,17 @@
 
 <img align="right" src="assets/koral-at-desk.png" width="260" alt="Illustration of Koral leaning back at her desk, laptop running code, with Tommy the chihuahua wearing a crown"/>
 
-I design AI-powered solutions for HR and recruiting work: systems of orchestrated skills, scripts, and workflows, each one built around a real process and designed to run it end to end.
+I build an AI solution for anything that takes more than one copy-paste. Mostly for HR and recruiting: systems of orchestrated skills, agents, scripts and workflows, each one built around a real process and designed to run it end to end.
 
 Some of what I've built:
-- A set of recruiting skills used by me and by hiring managers, covering the entire hiring flow
-- Tools that HR and employees use in their day to day
+- A second brain that runs my business, with AI workers for recruiting, sourcing, workshops and bureaucracy, and an AI advisor
+- Currently building: an AI-powered recruiting system that learns from every candidate and every interview
+- A CV-screening agent
+- A voice bot that handles bureaucratic phone calls for me
+- Skills, orchestrations, plugins and tools for the entire hiring flow, used by me and by hiring managers
 - A browser extension that helps me source smarter
-- Full orchestration and automation of opening a new role, end to end
-- A seven-skill AI system that walks a person through an entire job search (that one is public: [career-kit](https://github.com/koralbonfil-maker/career-kit))
+
+Two are public: [career-kit](https://github.com/koralbonfil-maker/career-kit), a seven-skill AI system that walks a person through an entire job search, and [metaview-auto-forward](https://github.com/koralbonfil-maker/metaview-auto-forward), which routes interview summaries to the right interviewer and never to a candidate.
 
 Most of my work lives in private repos, but the green squares tell the story.
 
